@@ -1,0 +1,128 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: monospace;
+    font-size: 18px;
+    font-weight: bolder;
+}
+.container{
+    width: 100%;
+    height: 100vh;
+    background-color: #000000;
+    ;
+}
+ #username{
+    margin: 10px 0;
+}
+input[type="email"] {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    background-color: #d1d0d0;
+    color: #988686;
+}
+input[type="text"] {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    background-color: #d1d0d0;
+    color: #988686;
+}
+input[type="password"] {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background-color: #d1d0d0;
+    color: #988686;
+}
+.form1{
+    width: 400px;
+    height: 550px;
+    background-color: #d1d0d0;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    border-radius: 10px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: #f5efa3;
+}
+.form1 h1{
+    font-size: 30px;
+    color: #fff;
+    text-shadow: 0 0 10px #e0a0a0, 0 0 30px #c47c7c;
+    position: absolute;
+    top: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.form1 form{
+    position: absolute;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    background: #38240d;
+    padding: 20px;
+    border-radius: 30px;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.2);
+}
+p{
+    color: #fff;
+    text-shadow: 0 0 10px #e0a0a0, 0 0 30px #c47c7c;
+    margin-top: 25px;
+    position: relative;
+    top: 225px;
+}
+
+button{
+    position: relative;
+    top: -10px; 
+    background-color: #988682;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+button:hover{
+    background-color: #c4b0ab;
+    color: #fff;
+    border: none;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.3);
+    text-shadow: 0 0 10px #e0a0a0, 0 0 30px #c47c7c;
+}
+#email::placeholder{
+    opacity: 0.5;
+    color: #5c4e4e;
+}
+#password::placeholder{
+    color: #988686;
+    opacity: 0.5;
+}
+a{
+    text-decoration: none;
+    color: #1f0808;
+}
+a:hover{
+    background-color: #988682;
+    background: none;
+    text-decoration: none;
+    color: #fff;
+    text-shadow: 10 0 10px #2c1a1a, 0 0 30px #140a0a;   
+}
+
+
